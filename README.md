@@ -1,3 +1,5 @@
+# Handwritten Digit Recognition using CNN
+
 ## Project Overview
 This project recognizes handwritten digits (0–9) using a Convolutional Neural Network (CNN). It uses the MNIST dataset and TensorFlow/Keras to build and train a deep learning model.
 
